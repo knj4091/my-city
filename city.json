@@ -1,0 +1,56 @@
+{
+  "districts": [
+    {
+      "id": 1,
+      "name": "yongsan",
+      "imageUrl": "https://raw.githubusercontent.com/knj4091/my-city/main/yongsan.png",
+      "places": [
+        {
+          "id": 101,
+          "name": "yongsan spot1",
+          "description": "description for yongsan spot1",
+          "imageUrl": "https://raw.githubusercontent.com/knj4091/my-city/main/%EC%8A%A4%ED%81%AC%EB%A6%B0%EC%83%B7%202026-11-16%20005207.png"
+        },
+        {
+          "id": 102,
+          "name": "yongsan spot2",
+          "description": "description for yongsan spot2",
+          "imageUrl": "https://raw.githubusercontent.com/knj4091/my-city/main/%EC%8A%A4%ED%81%AC%EB%A6%B0%EC%83%B7%202026-11-16%20005342.png"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "seongsu",
+      "imageUrl": "https://raw.githubusercontent.com/knj4091/my-city/main/%EC%8A%A4%ED%81%AC%EB%A6%B0%EC%83%B7%202026-11-16%20004758.png",
+      "places": [
+        {
+          "id": 201,
+          "name": "seongsu spot1",
+          "description": "description for seongsu spot1",
+          "imageUrl": "https://raw.githubusercontent.com/knj4091/my-city/main/%EC%8A%A4%ED%81%AC%EB%A6%B0%EC%83%B7%202026-11-16%20005447.png"
+        },
+        {
+          "id": 202,
+          "name": "seongsu spot2",
+          "description": "description for seongsu spot2",
+          "imageUrl": "https://raw.githubusercontent.com/knj4091/my-city/main/%EC%8A%A4%ED%81%AC%EB%A6%B0%EC%83%B7%202026-11-16%20005604.png"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "name": "hongdae",
+      "imageUrl": "https://raw.githubusercontent.com/knj4091/my-city/main/%EC%8A%A4%ED%81%AC%EB%A6%B0%EC%83%B7%202026-11-16%20005016.png",
+      "places": [
+        {
+          "id": 301,
+          "name": "hongdae spot1",
+          "description": "description for hongdae spot1",
+          "imageUrl": "https://raw.githubusercontent.com/knj4091/my-city/main/%EC%8A%A4%ED%81%AC%EB%A6%B0%EC%83%B7%202026-11-16%20005657.png"
+        },
+        {
+          "id": 302,
+          "name": "hongdae spot2",
+          "description": "description for hongdae spot2",
+          "imageUrl": "
